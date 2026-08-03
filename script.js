@@ -1,0 +1,1 @@
+function mensaje(){alert('¡Gracias por ayudar a cuidar el medio ambiente!');}
